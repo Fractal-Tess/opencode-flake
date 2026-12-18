@@ -8,15 +8,15 @@
 }:
 
 let
-  version = "2.6.1";
+  version = "2.6.4";
   sources = {
     x86_64-linux = {
       asset = "opencode-linux-x64.tar.gz";
-      hash = "sha256-kIAsV65sGqsyJ0QxSBLJykya7l6plNP3nVXUgDbl6gI=";
+      hash = "sha256-3yVR8elct/KiWCZDMDaT+vCdDNoWaJ1fn3sf84C90XA=";
     };
     aarch64-linux = {
       asset = "opencode-linux-arm64.tar.gz";
-      hash = "sha256-y9MyRrbkdm/J8PxurlYX++nckmqshB1ubBCQrU+JJbE=";
+      hash = "sha256-FEFsNKi3d6n08WMesXtsTQdcDHuacV1F63eCIXQ3rxk=";
     };
   };
   source = sources.${stdenv.hostPlatform.system};
